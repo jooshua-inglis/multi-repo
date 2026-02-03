@@ -1,0 +1,13 @@
+# Binaries
+/multi-repo
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
